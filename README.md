@@ -16,6 +16,16 @@ Este projeto realiza uma análise de dados de vendas utilizando Python, Pandas e
 - Faturamento por dia
 - Top 3 produtos mais vendidos
 - Faturamento por categoria
+- ## 📸 Visualizações
+
+### 📈 Faturamento por Dia
+![Faturamento](imagens/grafico1.png)
+
+### 🏆 Top Produtos
+![Produtos](imagens/grafico2.png)
+
+### 💰 Faturamento por Categoria
+![Categoria](imagens/grafico3.png)
 
 ## 🧠 Insights:
 
